@@ -1,0 +1,21 @@
+Feature,Importance
+cat__Contract_Month-to-month,1.0949234841256865
+cat__Contract_Two year,1.0181143581924523
+num__tenure,0.8361480952276356
+cat__PaymentMethod_Electronic check,0.3529305561855853
+cat__PaperlessBilling_No,0.31757717661917784
+cat__InternetService_Fiber optic,0.3070296155334871
+cat__InternetService_DSL,0.2990895167018115
+cat__MonthlyChargeBand_Premium,0.2856019084196173
+cat__TechSupport_No,0.28512976309761223
+cat__TechSupport_Yes,0.2771896642659378
+cat__MonthlyChargeBand_Medium,0.24071978431425248
+num__EstimatedAnnualRevenue,0.23232053102574157
+num__MonthlyCharges,0.23232053102574082
+cat__PaymentMethod_Mailed check,0.2164099095617744
+cat__PaperlessBilling_Yes,0.205566710299146
+cat__Contract_One year,0.18881959225327025
+cat__TenureGroup_49-72 Months,0.18550762203863644
+cat__OnlineSecurity_No,0.14711119449385962
+cat__PaymentMethod_Bank transfer (automatic),0.14534513483481318
+cat__TenureGroup_0-12 Months,0.13968338438196753

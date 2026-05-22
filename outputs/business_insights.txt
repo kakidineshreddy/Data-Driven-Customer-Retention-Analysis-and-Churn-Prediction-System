@@ -1,0 +1,56 @@
+Customer Churn Prediction and Business Intelligence Dashboard
+
+Executive Summary
+- Total customers analyzed: 7,043
+- Overall churn rate: 38.36%
+- Estimated annual recurring revenue: $5,237,193
+- Historical annualized revenue lost from churned customers: $2,341,931
+- Predicted annual revenue currently at risk: $2,920,898
+- Best model: Logistic Regression | Accuracy: 73.31% | Precision: 62.83% | Recall: 74.68% | F1: 68.24%
+
+Most At-Risk Customers
+- Customers on month-to-month contracts, early-tenure customers, customers with high monthly charges, fiber optic users, and customers using electronic check payments show higher churn risk.
+- The most commercially urgent group is the high-risk segment with high MonthlyCharges because preventing churn there protects the largest revenue pool.
+
+Top 5 Churn Drivers
+                            Feature  Importance
+       cat__Contract_Month-to-month    1.094923
+             cat__Contract_Two year    1.018114
+                        num__tenure    0.836148
+cat__PaymentMethod_Electronic check    0.352931
+           cat__PaperlessBilling_No    0.317577
+
+Churn Rate by Contract
+      Contract  Customers  ChurnRate  AvgMonthlyRevenue
+Month-to-month       3898   0.512571          62.496862
+      One year       1711   0.279369          61.449427
+      Two year       1434   0.157601          61.143689
+
+Churn Rate by Tenure Group
+ TenureGroup  Customers  ChurnRate  AvgMonthlyRevenue
+ 0-12 Months       1295   0.557529          63.291807
+13-24 Months       1188   0.479798          61.252744
+25-48 Months       2274   0.362797          61.380937
+49-72 Months       2286   0.255906          62.170337
+
+Churn Rate by Internet Service
+InternetService  Customers  ChurnRate  AvgMonthlyRevenue
+    Fiber optic       3158   0.550348          85.298068
+            DSL       2482   0.304996          55.368400
+             No       1403   0.147541          21.124105
+
+Business Recommendations
+1. Convert month-to-month customers into annual plans using targeted discounts, service bundles, and limited-time upgrade offers.
+2. Create a first-90-days onboarding program for new customers with proactive support calls, setup help, and satisfaction check-ins.
+3. Investigate high-charge churn by testing price-lock guarantees, flexible bundles, and personalized downgrade options before cancellation.
+4. Prioritize retention outreach for high-risk, high-revenue customers using the Churn_Probability and RevenueAtRisk fields.
+5. Reduce electronic-check churn by nudging customers toward automatic payments with small loyalty credits.
+6. Improve technical support availability for fiber optic customers and track support resolution time as a dashboard KPI.
+
+Dashboard KPIs to Track
+- Total Customers
+- Churn Rate
+- Predicted High-Risk Customers
+- Revenue at Risk
+- Average Monthly Revenue
+- Churn by Contract, Tenure, Internet Service, Payment Method, and Risk Segment

@@ -1,0 +1,6 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+CUST-DEMO-001,Female,0,Yes,No,5,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,89.90,449.50,Yes
+CUST-DEMO-002,Male,0,No,No,42,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No,No,Two year,No,Credit card (automatic),56.35,2366.70,No
+CUST-DEMO-003,Female,1,No,No,10,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,84.20,842.00,Yes
+CUST-DEMO-004,Male,0,Yes,Yes,64,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),24.75,1584.00,No
+CUST-DEMO-005,Female,0,Yes,Yes,24,Yes,No,DSL,Yes,No,Yes,Yes,No,Yes,One year,Yes,Mailed check,61.45,1474.80,No
