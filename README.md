@@ -1,0 +1,2 @@
+# Data-Driven-Customer-Retention-Analysis-and-Churn-Prediction-System
+Analyzes customer data to identify patterns and predict customer churn using machine learning techniques. It provides insights into key factors influencing customer retention and offers data-driven recommendations to help businesses reduce churn and improve customer satisfaction. The results are visualized through dashboards for decision-making.
